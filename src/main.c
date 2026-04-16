@@ -1,4 +1,4 @@
-#include <graphx.h>
+#include <./graphx.h>
 
 void begin(void);
 void end(void);

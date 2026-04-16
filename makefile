@@ -2,9 +2,9 @@
 # Makefile Options
 # ----------------------------
 
-NAME = DEMO
+NAME = ti-click
 ICON = icon.png
-DESCRIPTION = "CE C Toolchain Demo"
+DESCRIPTION = "A cookie clicker inspired game for TI-84 Plus CE"
 COMPRESSED = NO
 ARCHIVED = NO
 
